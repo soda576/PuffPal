@@ -1,0 +1,32 @@
+{
+  "name": "puffpal",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "build:preview": "next build && node -e \"for(const dir of ['public','.next/static']) require('fs').cpSync(dir,'.next/standalone/'+dir,{recursive:true})\"",
+    "test:companion": "node tests/companion.mjs",
+    "test:puffpal": "node tests/companion.mjs && node tests/library.mjs && node tests/privacy.mjs && node tests/index.mjs && node tests/rooms.mjs && node tests/circle.mjs && node tests/check-ins.mjs && node tests/rapport.mjs && node tests/dialogue.mjs && node tests/familiarity.mjs && node tests/visits.mjs && node tests/memory-integrity.mjs && node tests/corrections.mjs && node tests/recall.mjs",
+    "test:benchmark": "node tests/benchmark.mjs",
+    "test:browser": "node tests/browser.mjs && node tests/rapport-browser.mjs",
+    "test:narration": "node tests/narration.mjs && node tests/circle-browser.mjs",
+    "test:voice": "node tests/voice.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "dice-coefficient": "2.1.1",
+    "lucide-react": "^0.577.0",
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.7.5",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "playwright": "1.62.1",
+    "typescript": "^5.6.3"
+  }
+}

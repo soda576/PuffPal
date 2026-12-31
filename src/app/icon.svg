@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 204">
+  <title>PuffPal</title>
+  <defs><path id="cloud" d="M52 165C23 165 8 147 8 124C7 102 23 84 45 82C39 58 58 40 83 46C94 16 143 34 144 70C171 60 190 81 191 115C193 144 174 163 150 164Q97 167 52 165Z"/></defs>
+  <use href="#cloud" transform="translate(10 8)" fill="#d96735"/>
+  <use href="#cloud" fill="#f0af93"/>
+  <path d="M57 116q12-27 25 0m27 0q12-27 25 0" fill="none" stroke="#15131a" stroke-width="11" stroke-linecap="round"/>
+</svg>
